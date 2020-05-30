@@ -26,6 +26,12 @@ This is the format of the index.json :
 				"another remote link of the episode 2",
 				"you can have between 0 and infinity remote link(s)"
 			]
+		},
+		{
+			"episodeId" : 3,
+			"links" : [
+				"The episode 3 is not yet downloaded that's why \"localLink\" is not defined"
+			]
 		}
 	]
 }
