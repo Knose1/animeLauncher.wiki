@@ -4,7 +4,7 @@ This is the folder structure of the `episode` folder.
 Each time you create a folder, you must add an `index.json` (no upper case) in it.
 
 This is the format of the index.json :
-```
+```json
 {
 	"name" : "The name of your anime",
 	"episodes" : 
