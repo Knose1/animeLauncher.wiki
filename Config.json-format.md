@@ -1,5 +1,7 @@
 ```json
 {
+	"port": 3000,
+	"keepThumbnails": true,
 	"videoPlayers" : 
 	[
 		{
